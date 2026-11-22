@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.twitchyzombie.fish-tank",
+  "name": "Fish Tank",
+  "version": "1.0.0",
+  "author": "TwitchyZombie",
+  "license": "MIT",
+  "description": "A pixel-art aquarium for your bar with growing fish, tank decorating, and selectable lighting.",
+  "homepage": "https://github.com/TwitchyZombie/fish-tank",
+  "repository": "https://github.com/TwitchyZombie/fish-tank.git",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Fish Tank",
+    "description": "Open your aquarium",
+    "category": "Lifestyle",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
