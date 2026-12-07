@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Wayland
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 PanelWindow {
@@ -65,9 +66,9 @@ PanelWindow {
                                                        popup.screenHeight - popup.margin - height)))
     }
 
-    borderSpec: Border.localOrSurfaceSpec("popups", "border", Color.popups.border,
-                                          Color.popups.border, Math.max(1, Style.space(2)))
-    color: Color.popups.background
+    borderSpec: Border.localOrSurfaceSpec("popups", "border", Commons.Color.popups.border,
+                                          Commons.Color.popups.border, Math.max(1, Style.space(2)))
+    color: Commons.Color.popups.background
     radius: Style.cornerRadius
     padding: Style.spacing.popupPadding
     opacity: popup.open ? 1 : 0

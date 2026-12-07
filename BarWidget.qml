@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Controls as Controls
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Art.js" as Art
 
@@ -376,7 +377,7 @@ BarWidget {
             width: parent.width
             text: "Fish Tank"
             textFormat: Text.PlainText
-            color: Color.foreground
+            color: Commons.Color.foreground
             font.family: Style.font.family
             font.pixelSize: Style.space(17)
             font.bold: true
@@ -427,7 +428,7 @@ BarWidget {
             text: root.waterWarning + (root.toxicityLoss ? " " + root.toxicityLoss : "")
             textFormat: Text.PlainText
             wrapMode: Text.Wrap
-            color: Color.urgent
+            color: Commons.Color.urgent
             font.family: Style.font.family
             font.pixelSize: Style.space(12)
           }
@@ -485,7 +486,7 @@ BarWidget {
                   root.choosingFish ? "Add fish or select a resident to see its growth." :
                   "Click the water to feed your fish. They grow as they eat."
             textFormat: Text.PlainText
-            color: Color.foreground
+            color: Commons.Color.foreground
             font.family: Style.font.family
             font.pixelSize: Style.space(12)
           }
@@ -498,7 +499,7 @@ BarWidget {
             Text {
               text: "Background"
               textFormat: Text.PlainText
-              color: Color.foreground
+              color: Commons.Color.foreground
               font.family: Style.font.family
               font.pixelSize: Style.space(12)
               height: backgroundPicker.implicitHeight
@@ -529,7 +530,7 @@ BarWidget {
             Text {
               text: "Sand depth  " + root.sandDepth + " px"
               textFormat: Text.PlainText
-              color: Color.foreground
+              color: Commons.Color.foreground
               font.family: Style.font.family
               font.pixelSize: Style.space(12)
               height: removeSand.implicitHeight
@@ -624,7 +625,7 @@ BarWidget {
             Text {
               text: root.selection ? root.selection.definition.name + "  ×" + root.selection.size : ""
               textFormat: Text.PlainText
-              color: Color.foreground
+              color: Commons.Color.foreground
               font.family: Style.font.family
               font.pixelSize: Style.space(12)
               height: smaller.implicitHeight
@@ -673,7 +674,7 @@ BarWidget {
             Text {
               text: root.selection ? root.selection.angle + "°" : ""
               textFormat: Text.PlainText
-              color: Color.foreground
+              color: Commons.Color.foreground
               font.family: Style.font.family
               font.pixelSize: Style.space(12)
               height: rotateLeft.implicitHeight
@@ -714,7 +715,7 @@ BarWidget {
             text: "Last piranha catch: " + new Date(root.lastPredationAt).toLocaleString(Qt.locale(), Locale.ShortFormat)
             textFormat: Text.PlainText
             wrapMode: Text.Wrap
-            color: Color.foreground
+            color: Commons.Color.foreground
             font.family: Style.font.family
             font.pixelSize: Style.space(12)
           }
